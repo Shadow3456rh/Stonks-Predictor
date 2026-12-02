@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01 03:34:17 UTC",
+  "timestamp": "2026-12-02 11:35:22 UTC",
   "features": [
     "Open",
     "High",
@@ -15,40 +15,40 @@
     "Spread"
   ],
   "target": "Target_Next_Close",
-  "train_samples": 1996,
-  "test_samples": 499,
+  "train_samples": 2000,
+  "test_samples": 500,
   "models": {
     "Linear_Regression": {
       "model_name": "Linear_Regression",
-      "rmse": 8.9137,
-      "mae": 5.9723,
+      "rmse": 8.9372,
+      "mae": 6.0148,
       "r2": 0.9881,
-      "inference_time_ms": 1.02,
-      "train_time_sec": 0.019
+      "inference_time_ms": 1.05,
+      "train_time_sec": 0.022
     },
     "KNN_Regressor": {
       "model_name": "KNN_Regressor",
-      "rmse": 16.2795,
-      "mae": 11.3962,
-      "r2": 0.9603,
-      "inference_time_ms": 6.74,
+      "rmse": 16.4094,
+      "mae": 11.4884,
+      "r2": 0.9598,
+      "inference_time_ms": 8.64,
       "train_time_sec": 0.004
     },
     "Decision_Tree": {
       "model_name": "Decision_Tree",
-      "rmse": 14.9647,
-      "mae": 9.7139,
+      "rmse": 14.9848,
+      "mae": 9.7371,
       "r2": 0.9665,
-      "inference_time_ms": 0.6,
-      "train_time_sec": 0.008
+      "inference_time_ms": 0.81,
+      "train_time_sec": 0.01
     },
     "Random_Forest": {
       "model_name": "Random_Forest",
-      "rmse": 10.1755,
-      "mae": 7.1666,
-      "r2": 0.9845,
-      "inference_time_ms": 22.71,
-      "train_time_sec": 0.227
+      "rmse": 10.2045,
+      "mae": 7.1865,
+      "r2": 0.9844,
+      "inference_time_ms": 23.22,
+      "train_time_sec": 0.26
     }
   }
 }
