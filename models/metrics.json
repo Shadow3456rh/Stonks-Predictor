@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24 23:55:22 UTC",
+  "timestamp": "2026-12-25 19:12:51 UTC",
   "features": [
     "Open",
     "High",
@@ -23,32 +23,32 @@
       "rmse": 8.0031,
       "mae": 5.5596,
       "r2": 0.9908,
-      "inference_time_ms": 1.05,
-      "train_time_sec": 0.019
+      "inference_time_ms": 1.41,
+      "train_time_sec": 0.032
     },
     "KNN_Regressor": {
       "model_name": "KNN_Regressor",
       "rmse": 14.0148,
       "mae": 9.9922,
       "r2": 0.9717,
-      "inference_time_ms": 8.69,
-      "train_time_sec": 0.004
+      "inference_time_ms": 8.85,
+      "train_time_sec": 0.005
     },
     "Decision_Tree": {
       "model_name": "Decision_Tree",
       "rmse": 10.6918,
       "mae": 8.0349,
       "r2": 0.9835,
-      "inference_time_ms": 0.91,
+      "inference_time_ms": 0.86,
       "train_time_sec": 0.011
     },
     "Random_Forest": {
       "model_name": "Random_Forest",
       "rmse": 9.387,
-      "mae": 6.8104,
+      "mae": 6.8105,
       "r2": 0.9873,
-      "inference_time_ms": 23.4,
-      "train_time_sec": 0.268
+      "inference_time_ms": 23.09,
+      "train_time_sec": 0.271
     }
   }
 }
