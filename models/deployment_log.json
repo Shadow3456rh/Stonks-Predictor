@@ -3102,5 +3102,37 @@
         "rmse": 9.4905
       }
     }
+  },
+  {
+    "run_id": "442d7bf3",
+    "timestamp": "2027-01-02 01:49:54 UTC",
+    "deployed_model": "Linear_Regression",
+    "selection_criterion": "r2",
+    "metrics_at_deployment": {
+      "model_name": "Linear_Regression",
+      "rmse": 7.9428,
+      "mae": 5.4619,
+      "r2": 0.9908,
+      "inference_time_ms": 1.26,
+      "train_time_sec": 0.047
+    },
+    "all_candidates_summary": {
+      "Linear_Regression": {
+        "r2": 0.9908,
+        "rmse": 7.9428
+      },
+      "KNN_Regressor": {
+        "r2": 0.9793,
+        "rmse": 11.9415
+      },
+      "Decision_Tree": {
+        "r2": 0.985,
+        "rmse": 10.1594
+      },
+      "Random_Forest": {
+        "r2": 0.9869,
+        "rmse": 9.4908
+      }
+    }
   }
 ]
